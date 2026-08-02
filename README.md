@@ -47,13 +47,13 @@ To install **Egyptour**, follow these steps:
 Linux and macOS:
 
 ```bash
-sudo git clone https://github.com/ahmed-abd-alalim/Egyptour.git
+sudo git clone https://github.com/ahmedmhariryy/Egyptour.git
 ```
 
 Windows:
 
 ```bash
-git clone https://github.com/ahmed-abd-alalim/Egyptour.git
+git clone https://github.com/ahmedmhariryy/Egyptour.git
 ```
 
 
