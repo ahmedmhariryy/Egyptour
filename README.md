@@ -60,7 +60,7 @@ git clone https://github.com/ahmedmhariryy/Egyptour.git
 ## Contact
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/ahmed-abd-alalim-286768299/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a>
+  <a href="linkedin.com/in/ahmed-elhariry-0b548b388" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" style="border-radius: 30px" target="_blank"></a>
 </p>
 
 
